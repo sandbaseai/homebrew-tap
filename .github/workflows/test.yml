@@ -27,7 +27,7 @@ jobs:
         uses: Homebrew/actions/setup-homebrew@23156a3d9674d7f52f74f1a58979ec4d77847166
 
       - name: Check formula style
-        run: brew style sandbaseai/tap
+        run: brew style sandbaseai/tap/sandbaseai-cli
 
       - name: Audit formula
         run: brew audit --strict sandbaseai/tap/sandbaseai-cli

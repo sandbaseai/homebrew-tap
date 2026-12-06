@@ -2,7 +2,7 @@
 
 [![Test formula](https://github.com/sandbaseai/homebrew-tap/actions/workflows/test.yml/badge.svg)](https://github.com/sandbaseai/homebrew-tap/actions/workflows/test.yml)
 [![Latest CLI release](https://img.shields.io/github/v/release/sandbaseai/cli)](https://github.com/sandbaseai/cli/releases/latest)
-[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-5a67d8)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sandbaseai%2Fcli/versions/0.1.17)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-5a67d8)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sandbaseai%2Fcli/versions/latest)
 [![GitHub stars](https://img.shields.io/github/stars/sandbaseai/cli?style=social)](https://github.com/sandbaseai/cli/stargazers)
 
 This repository provides the official Homebrew formulas for SandBase command-line tools.
@@ -20,7 +20,7 @@ The fully qualified install command follows Homebrew 6's least-privilege trust
 model: it trusts this formula only, not every current or future item in the tap.
 
 It connects Codex, Claude Code, Cursor, Gemini CLI, Windsurf, OpenCode, and other
-supported MCP clients to 2,000+ AI models and APIs with one onboarding command.
+supported MCP clients to 2,900+ AI models and APIs with one onboarding command.
 
 Inspect the verified 25-client catalog without signing in or changing configuration:
 
