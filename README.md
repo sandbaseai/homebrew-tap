@@ -20,9 +20,9 @@ The fully qualified install command follows Homebrew 6's least-privilege trust
 model: it trusts this formula only, not every current or future item in the tap.
 
 It connects Codex, Claude Code, Cursor, Gemini CLI, Windsurf, OpenCode, and other
-supported MCP clients to 2,900+ AI models and APIs with one onboarding command.
+supported MCP clients to 3,900+ AI models and APIs with one onboarding command.
 
-Inspect the verified 25-client catalog without signing in or changing configuration:
+Inspect the verified 26-client catalog without signing in or changing configuration:
 
 ```sh
 sandbase catalog --json
@@ -30,7 +30,7 @@ sandbase catalog --json
 
 - [Source code and documentation](https://github.com/sandbaseai/cli)
 - [Star the actively maintained CLI](https://github.com/sandbaseai/cli/stargazers)
-- [Verified 25-client install guide](https://github.com/sandbaseai/cli/blob/main/llms-install.md)
+- [Verified 26-client install guide](https://github.com/sandbaseai/cli/blob/main/llms-install.md)
 - [Security-focused walkthrough](https://blog.sandbase.ai/sandbase-cli-mcp-bridge-25-ai-clients/)
 - [npm package](https://www.npmjs.com/package/@sandbaseai/cli)
 
