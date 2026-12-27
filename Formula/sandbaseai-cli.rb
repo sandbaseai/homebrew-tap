@@ -1,8 +1,8 @@
 class SandbaseaiCli < Formula
   desc "CLI and MCP bridge for 3,900+ AI models and APIs"
   homepage "https://sandbaseai.github.io/cli/"
-  url "https://github.com/sandbaseai/cli/releases/download/v0.3.17/sandbaseai-cli-0.3.17.tgz"
-  sha256 "c80b644dc07885d1b4f14e5297b1bd1a820c52129a307e99c828a9bd3019bfef"
+  url "https://github.com/sandbaseai/cli/releases/download/v0.3.18/sandbaseai-cli-0.3.18.tgz"
+  sha256 "1888a90c3057175ba783841072ff4ad3df9b820224a2f793b220773165475025"
   license "Apache-2.0"
 
   depends_on "node"
