@@ -13,24 +13,36 @@ Install the actively maintained open-source CLI and MCP bridge:
 
 ```sh
 brew install sandbaseai/tap/sandbaseai-cli
-sandbase connect
+sandbase --version
 ```
 
 The fully qualified install command follows Homebrew 6's least-privilege trust
 model: it trusts this formula only, not every current or future item in the tap.
 
-It connects Codex, Claude Code, Cursor, Gemini CLI, Windsurf, OpenCode, and other
-supported MCP clients to 4,500+ AI models and APIs with one onboarding command.
-
-Inspect the verified 26-client catalog without signing in or changing configuration:
+Check [supported clients](https://sandbaseai.github.io/cli/guides/) without signing in or changing configuration.
 
 ```sh
-sandbase catalog --json
+sandbase catalog
+sandbase catalog --client codex
 ```
+
+Use `sandbase catalog --json` for scripts. To sign in and configure Codex, run
+`sandbase connect --client codex`, then restart Codex.
+
+## Upgrade SandBase CLI
+
+```sh
+brew update && brew upgrade sandbaseai/tap/sandbaseai-cli
+"$(brew --prefix sandbaseai/tap/sandbaseai-cli)/bin/sandbase" --version
+sandbase --version
+```
+
+If the versions differ, [check which installation your shell uses](https://sandbaseai.github.io/cli/#upgrade)
+before installing another copy.
 
 - [Source code and documentation](https://github.com/sandbaseai/cli)
 - [Star the actively maintained CLI](https://github.com/sandbaseai/cli/stargazers)
-- [Verified 26-client install guide](https://github.com/sandbaseai/cli/blob/main/llms-install.md)
+- [Client install guide](https://github.com/sandbaseai/cli/blob/main/llms-install.md)
 - [Security-focused walkthrough](https://blog.sandbase.ai/sandbase-cli-mcp-bridge-25-ai-clients/)
 - [npm package](https://www.npmjs.com/package/@sandbaseai/cli)
 
