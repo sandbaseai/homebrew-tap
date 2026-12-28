@@ -15,7 +15,8 @@ class SandbaseaiCli < Formula
   test do
     output = shell_output("#{bin}/sandbase catalog --json")
     assert_match '"schemaVersion": 1', output
-    assert_equal 26, output.scan('"id":').length
+    assert_equal 27, output.scan('"id":').length
     assert_match "minimax-code", output
+    assert_match "rovo", output
   end
 end
